@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Purebook — Welcome</title>
+  <link rel="icon" href="static/img/cross.png">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&family=Inter:wght@400;700;900&family=Literata:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/css/style.css" />
+</head>
+<body class="theme-neon">
+
+  <!-- Language modal (first visit) -->
+  <div class="modal" id="langModal" aria-hidden="true">
+    <div class="modal-content">
+      <div class="modal-actions">
+        <button class="btn btn-accent" data-lang="en">English</button>
+        <button class="btn btn-pink" data-lang="fa">فارسی</button>
+      </div>
+    </div>
+  </div>
+
+  <button class="hamburger" aria-controls="navbar" aria-expanded="false" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="backdrop" hidden></div>
+  <header id="navbar" class="nav">
+    <div class="brand">
+      <span class="logo-glow">PURE</span><span class="logo-dot">•</span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html" data-key="nav-home">Welcome</a></li>
+        <li><a href="#about" data-key="nav-works">About me</a></li>
+        <li><a href="#support" data-key="nav-support">Donate</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button id="langToggle" class="chip">🌐</button>
+      <button id="musicToggle" class="chip">♫</button>
+      <button id="hideNav" class="chip">☰</button>
+    </div>
+  </header>
+  <main class="hero" id="hero">
+    <div class="layer skyline" data-depth="0.15" aria-hidden="true"></div>
+    <div class="layer fog" data-depth="0.25" aria-hidden="true"></div>
+    <div class="layer geo" data-depth="0.35" aria-hidden="true"></div>
+    <div class="layer glow" aria-hidden="true"></div>
+    <div id="geo-tri"></div>
+    <section class="welcome">
+      <a href="#works" class="btn btn-accent big" data-key="cta-start">Start Reading</a>
+    </section>
+    <div class="scroll-hint" aria-hidden="true">
+      <span data-key="scroll">Scroll</span>
+      <div class="chev"></div>
+    </div>
+  </main>
+  <section id="about" class="section">
+    <h2 data-key="about-title">About the Author</h2>
+    <p data-key="about-text">Bio and philosophy of writing will be here.</p>
+  </section>
+
+  <section id="works" class="section works">
+    <h2 data-key="works-title">Works</h2>
+    <p data-key="works-text"></p>
+      <section class="bookshelf">
+        <a href="#" class="book">
+          <div class="book-inner">
+            <div class="book-front">
+              <img src="static/img/BookCover/1.png" alt="Book Cover">
+            </div>
+            <div class="book-back">
+              <h3>Book Title</h3>
+              <p>This is a short description about the book.</p>
+            </div>
+          </div>
+        </a>
+
+        <a href="#" class="book">
+          <div class="book-inner">
+            <div class="book-front">
+              <img src="static/img/BookCover/1.jpg" alt="Book Cover">
+            </div>
+            <div class="book-back">
+              <h3>Another Book</h3>
+              <p>Back side description of the second book.</p>
+            </div>
+          </div>
+        </a>
+
+        <a href="#" class="book">
+          <div class="book-inner">
+            <div class="book-front">
+              <img src="static/img/BookCover/2.jpg" alt="Book Cover">
+            </div>
+            <div class="book-back">
+              <h3>Third Book</h3>
+              <p>Interesting notes or synopsis here.</p>
+            </div>
+          </div>
+        </a>
+        <a href="#" class="book">
+          <div class="book-inner">
+            <div class="book-front">
+              <img src="static/img/BookCover/1.png" alt="Book Cover">
+            </div>
+            <div class="book-back">
+              <h3>Book Title</h3>
+              <p>This is a short description about the book.</p>
+            </div>
+          </div>
+        </a>
+
+        <a href="#" class="book">
+          <div class="book-inner">
+            <div class="book-front">
+              <img src="static/img/BookCover/1.jpg" alt="Book Cover">
+            </div>
+            <div class="book-back">
+              <h3>Another Book</h3>
+              <p>Back side description of the second book.</p>
+            </div>
+          </div>
+        </a>
+
+        <a href="#" class="book">
+          <div class="book-inner">
+            <div class="book-front">
+              <img src="static/img/BookCover/2.jpg" alt="Book Cover">
+            </div>
+            <div class="book-back">
+              <h3>Third Book</h3>
+              <p>Interesting notes or synopsis here.</p>
+            </div>
+          </div>
+        </a>
+        <a href="#" class="book">
+          <div class="book-inner">
+            <div class="book-front">
+              <img src="static/img/BookCover/1.png" alt="Book Cover">
+            </div>
+            <div class="book-back">
+              <h3>Book Title</h3>
+              <p>This is a short description about the book.</p>
+            </div>
+          </div>
+        </a>
+
+        <a href="#" class="book">
+          <div class="book-inner">
+            <div class="book-front">
+              <img src="static/img/BookCover/1.jpg" alt="Book Cover">
+            </div>
+            <div class="book-back">
+              <h3>Another Book</h3>
+              <p>Back side description of the second book.</p>
+            </div>
+          </div>
+        </a>
+
+        <a href="#" class="book">
+          <div class="book-inner">
+            <div class="book-front">
+              <img src="static/img/BookCover/2.jpg" alt="Book Cover">
+            </div>
+            <div class="book-back">
+              <h3>Third Book</h3>
+              <p>Interesting notes or synopsis here.</p>
+            </div>
+          </div>
+        </a>
+      </section>
+      
+    </div>
+  </section>
+
+    <section class="section">
+    <h2 data-key="chapter-title">Chapters</h2>
+    <p data-key="chapter-text"></p>
+      <section class="bookshelf">
+        <a href="reading.html" class="book">
+          <div class="book-inner">
+            <div class="book-front">
+              <img src="static/img/BookCover/1.png" alt="Book Cover">
+            </div>
+            <div class="book-back">
+              <h3>Book Title</h3>
+              <p>This is a short description about the book.</p>
+            </div>
+          </div>
+        </a>
+      </section>
+      
+    </div>
+  </section>
+
+  <section id="support" class="section">
+    <h1>❤</h1>
+    <div id="buttonArea" class="button-container"></div>
+  </section>
+
+  <footer>
+    <p>📧 Email: <a href="mailto:youremail@example.com">youremail@example.com</a></p>
+    <p>🌐 Follow me on 
+      <a href="https://twitter.com/yourprofile" target="_blank">Twitter</a> | 
+      <a href="https://instagram.com/yourprofile" target="_blank">Instagram</a>
+    </p>
+    <p>© 2025 Pure Book. All rights reserved.</p>
+  </footer>
+
+  <audio id="bgm" controls preload="auto" loop style="display: none;">
+  </audio>
+  <div id="cursorBook" aria-hidden="true"></div>
+  <script src="static/js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Purebook — Reading</title>
+  <link rel="stylesheet" href="static/css/style.css" />
+  <link rel="stylesheet" href="static/css/reading.css" />
+  <link rel="icon" href="static/img/cross.png">
+</head>
+<body class="theme-neon reading-page">
+  <div class="modal" id="langModal" aria-hidden="true">
+    <div class="modal-content">
+      <div class="modal-actions">
+        <button class="btn btn-accent" data-lang="en">English</button>
+        <button class="btn btn-pink" data-lang="fa">فارسی</button>
+      </div>
+    </div>
+  </div>
+  <button class="hamburger" aria-controls="navbar" aria-expanded="false" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="backdrop" hidden></div>
+  <header id="navbar" class="nav">
+    <div class="brand">
+      <span class="logo-glow">PURE</span><span class="logo-dot">•</span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html" data-key="nav-home">Welcome</a></li>
+        <li><a href="#about" data-key="nav-works">About me</a></li>
+        <li><a href="#support" data-key="nav-support">Donate</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button id="langToggle" class="chip">🌐</button>
+      <button id="musicToggle" class="chip">♫</button>
+      <button id="hideNav" class="chip">☰</button>
+    </div>
+  </header>
+  <div class="background"></div>
+  <div id="cursorFollower" aria-hidden="true"></div>
+  <main id="book" aria-label="Reading area">
+    <br><br><br><br>
+    <div class="paper" id="paper">
+      <article id="bookContent" class="reading-body">
+      </article>
+    </div>
+    <ul class="pagination" id="pagination"></ul>
+    <br><br>
+    <br><br>
+    <br><br>
+    <br><br>
+    <br><br>
+  </main>
+  <div id="readerControls" class="options-panel group" role="toolbar" aria-label="Reading controls">
+    <button onclick="adjustFontSize(1)">A+</button>
+    <button onclick="adjustFontSize(-1)">A-</button>
+    <button onclick="switchFont('serif')">Serif</button>
+    <button onclick="switchFont('sans')">Sans</button>
+    <button onclick="switchFont('nazanin')">B Nazanin</button>
+    <button onclick="setTheme('light')">☀ Light</button>
+    <button onclick="setTheme('dark')">🌙 Dark</button>
+  </div>
+  <audio id="bgm" controls preload="auto" loop style="display: none;">
+  </audio>
+  <div id="cursorBook" aria-hidden="false"></div>
+  <script src="static/js/script.js"></script>
+</body>
+</html>
